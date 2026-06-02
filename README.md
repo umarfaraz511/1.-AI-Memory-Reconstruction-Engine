@@ -1,4 +1,13 @@
-# 🧠 AI Memory Reconstruction Engine (AMRE)
+# 🧠 AI Memory Reconstruction Engine
+<img width="957" height="440" alt="p1" src="https://github.com/user-attachments/assets/166e30c7-b7c4-4597-bf6f-e768040aa0d4" />
+<img width="955" height="443" alt="p2" src="https://github.com/user-attachments/assets/5e97736e-d9c7-4d1a-9c91-43785481d875" />
+<img width="960" height="442" alt="p3" src="https://github.com/user-attachments/assets/584902ab-4487-4c15-8cf1-47ab8f450f17" />
+
+<img width="957" height="443" alt="p4" src="https://github.com/user-attachments/assets/489a18b0-c6c3-4856-9f1c-75ab9bebe5bd" />
+<img width="953" height="441" alt="p5" src="https://github.com/user-attachments/assets/883615a8-9b96-4a70-9429-28aa5ad0e125" />
+<img width="956" height="439" alt="p6" src="https://github.com/user-attachments/assets/fe5e0b80-aba7-467e-ae2e-c255e1ddab4f" />
+
+
 
 > Enterprise-grade AI-powered missing data reconstruction platform — built with FastAPI, React, and Groq LLM.
 
