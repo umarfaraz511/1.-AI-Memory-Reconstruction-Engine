@@ -1,3 +1,6 @@
+## 🎥 Project Demo
+
+https://github.com/user-attachments/assets/58d9afbf-74ec-40e6-a0e5-9f525e0a0d3d
 # 🧠 AI Memory Reconstruction Engine
 <img width="957" height="440" alt="p1" src="https://github.com/user-attachments/assets/166e30c7-b7c4-4597-bf6f-e768040aa0d4" />
 <img width="955" height="443" alt="p2" src="https://github.com/user-attachments/assets/5e97736e-d9c7-4d1a-9c91-43785481d875" />
